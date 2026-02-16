@@ -4,29 +4,21 @@ interface TestimonialProps {
   name: string;
   text: string;
   time: string;
-  image?: string;
+  avatarColor?: string;
 }
 
-export const Testimonial: React.FC<TestimonialProps> = ({ name, text, time, image }) => {
+export const Testimonial: React.FC<TestimonialProps> = ({ name, text, time, avatarColor = "bg-purple-500" }) => {
   return (
-    <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-200 mb-4 max-w-lg mx-auto transform hover:scale-[1.02] transition-transform">
-      <div className="flex items-center mb-2">
-        <div className="w-10 h-10 rounded-full bg-gray-200 mr-3 overflow-hidden flex-shrink-0">
-          {image ? (
-            <img src={image} alt={name} className="w-full h-full object-cover" />
-          ) : (
-            <div className="w-full h-full bg-gray-300 flex items-center justify-center text-gray-500 font-bold">
-              {name.charAt(0)}
-            </div>
-          )}
-        </div>
-        <div>
-          <p className="text-sm font-bold text-[#128C7E]">{name}</p>
-        </div>
+    <div className="flex items-start space-x-2 mb-4 max-w-md mx-auto w-full">
+      <div className={`w-8 h-8 rounded-full ${avatarColor} flex items-center justify-center text-white text-xs font-bold flex-shrink-0 mt-1`}>
+        {name.charAt(0)}
       </div>
-      <div className="bg-[#DCF8C6] p-3 rounded-lg rounded-tl-none inline-block relative text-gray-800 text-sm md:text-base">
-        {text}
-        <span className="text-[10px] text-gray-500 block text-right mt-1">{time}</span>
+      <div className="flex flex-col">
+        <span className="text-xs text-gray-500 ml-1 mb-0.5">{name}</span>
+        <div className="bg-white p-3 rounded-lg rounded-tl-none shadow-sm border border-gray-100 relative text-gray-800 text-sm">
+          <p className="mr-8 mb-1 leading-snug">{text}</p>
+          <span className="text-[10px] text-gray-400 absolute right-2 bottom-1">{time}</span>
+        </div>
       </div>
     </div>
   );
