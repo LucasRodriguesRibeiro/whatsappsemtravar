@@ -377,7 +377,7 @@ function App() {
                 MELHOR OPÇÃO
               </div>
               <h3 className="font-bold text-green-800 text-lg mb-4">Nosso Guia Completo</h3>
-              <div className="text-4xl font-bold text-slate-900 mb-2">R$ 47</div>
+              <div className="text-4xl font-bold text-slate-900 mb-2">R$ 19,90</div>
               <p className="text-sm text-green-600 mb-4">Você mesmo faz em casa</p>
               <Check className="w-12 h-12 text-green-500 mx-auto" />
             </div>
@@ -386,9 +386,9 @@ function App() {
           <div className="text-center max-w-lg mx-auto">
             <p className="text-slate-500 mb-2">Hoje você não paga <span className="line-through decoration-red-500">R$248</span></p>
             <div className="text-6xl font-black text-slate-900 mb-2 tracking-tighter">
-              R$ 47
+              R$ 19,90
             </div>
-            <p className="text-slate-600 font-medium mb-8">ou 5x de R$ 9,40</p>
+            <p className="text-slate-600 font-medium mb-8">ou em até 2x de R$ 9,95</p>
 
             <Button onClick={() => window.location.href = 'https://pay.hotmart.com/T104309163R?off=7o9k0p9q'} fullWidth pulse className="bg-green-600 hover:bg-green-700 text-white shadow-green-500/50 mb-6 text-xl py-5">
               QUERO RESOLVER AGORA
